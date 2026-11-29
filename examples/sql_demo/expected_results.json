@@ -1,0 +1,98 @@
+{
+  "synthetic": true,
+  "snapshot_exclusive": "2026-11-01T00:00:00+08:00",
+  "counts": {
+    "customers": 1500,
+    "products": 100,
+    "orders": 10000,
+    "order_items": 25063,
+    "refunds": 1309
+  },
+  "payment_cohort_monthly": [
+    {
+      "month": "2025-11",
+      "paid_orders": 776,
+      "paid_amount": "870836.92",
+      "successful_refund_amount": "25967.16",
+      "net_sales": "844869.76"
+    },
+    {
+      "month": "2025-12",
+      "paid_orders": 715,
+      "paid_amount": "773186.56",
+      "successful_refund_amount": "21085.91",
+      "net_sales": "752100.65"
+    },
+    {
+      "month": "2026-01",
+      "paid_orders": 734,
+      "paid_amount": "820392.75",
+      "successful_refund_amount": "24461.50",
+      "net_sales": "795931.25"
+    },
+    {
+      "month": "2026-02",
+      "paid_orders": 728,
+      "paid_amount": "775329.95",
+      "successful_refund_amount": "17054.65",
+      "net_sales": "758275.30"
+    },
+    {
+      "month": "2026-03",
+      "paid_orders": 730,
+      "paid_amount": "809407.51",
+      "successful_refund_amount": "26848.94",
+      "net_sales": "782558.57"
+    },
+    {
+      "month": "2026-04",
+      "paid_orders": 733,
+      "paid_amount": "829319.88",
+      "successful_refund_amount": "27790.72",
+      "net_sales": "801529.16"
+    },
+    {
+      "month": "2026-05",
+      "paid_orders": 752,
+      "paid_amount": "829189.61",
+      "successful_refund_amount": "30257.12",
+      "net_sales": "798932.49"
+    },
+    {
+      "month": "2026-06",
+      "paid_orders": 748,
+      "paid_amount": "800362.82",
+      "successful_refund_amount": "28572.21",
+      "net_sales": "771790.61"
+    },
+    {
+      "month": "2026-07",
+      "paid_orders": 732,
+      "paid_amount": "813806.14",
+      "successful_refund_amount": "33197.50",
+      "net_sales": "780608.64"
+    },
+    {
+      "month": "2026-08",
+      "paid_orders": 801,
+      "paid_amount": "896279.53",
+      "successful_refund_amount": "28655.26",
+      "net_sales": "867624.27"
+    },
+    {
+      "month": "2026-09",
+      "paid_orders": 785,
+      "paid_amount": "842930.71",
+      "successful_refund_amount": "28628.38",
+      "net_sales": "814302.33"
+    },
+    {
+      "month": "2026-10",
+      "paid_orders": 529,
+      "paid_amount": "590390.62",
+      "successful_refund_amount": "10809.01",
+      "net_sales": "579581.61"
+    }
+  ],
+  "seed": 20261129
+}

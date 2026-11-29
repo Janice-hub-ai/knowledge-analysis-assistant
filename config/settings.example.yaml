@@ -1,0 +1,52 @@
+# Model credentials are configured locally through the web interface.
+llm:
+  provider: qwen
+  model: qwen-plus
+  temperature: 0.2
+  max_tokens: 4096
+  api_key: null
+  base_url: https://dashscope.aliyuncs.com/compatible-mode/v1
+embedding:
+  provider: qwen
+  model: text-embedding-v4
+  dimensions: 1024
+  api_key: null
+  base_url: https://dashscope.aliyuncs.com/compatible-mode/v1
+vision_llm:
+  enabled: false
+  provider: qwen
+  model: qwen-vl-plus
+  max_image_size: 2048
+  api_key: null
+vector_store:
+  provider: chroma
+  persist_directory: ./data/db/chroma
+  collection_name: my_knowledge
+retrieval:
+  dense_top_k: 10
+  sparse_top_k: 10
+  fusion_top_k: 5
+  rrf_k: 60
+rerank:
+  enabled: false
+  provider: llm
+  model: qwen-plus
+  top_k: 5
+evaluation:
+  enabled: false
+  provider: custom
+  metrics: [hit_rate, mrr]
+observability:
+  log_level: INFO
+  trace_enabled: true
+  trace_file: ./logs/traces.jsonl
+  structured_logging: true
+ingestion:
+  chunk_size: 1000
+  chunk_overlap: 200
+  splitter: recursive
+  batch_size: 32
+  chunk_refiner:
+    use_llm: false
+  metadata_enricher:
+    use_llm: false
